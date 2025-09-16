@@ -1,0 +1,42 @@
+.gpt3_blog {
+    display: flex;
+    flex-direction: column;
+}
+
+.gpt3_blog-heading {
+    width: 100%;
+    text-align: left;
+
+    margin-bottom: 5rem;
+}
+
+.gpt3_blog-heading h1 {
+    font-size: 62px;
+    line-height: 75px;
+    font-family: var(--font-family);
+    font-weight: 800;
+}
+
+.gpt3_blog-container
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.gpt3_blog-container_groups
+{
+    flex: 1;
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 2rem;
+}
+
+
+@media screen and (max-width: 550px) {
+    .gpt3__blog-heading h1 {
+        font-size: 34px;
+        line-height: 42px;
+    }
+
+}
